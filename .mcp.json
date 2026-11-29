@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pbj320": {
+      "type": "http",
+      "url": "https://www.pbj320.com/mcp/public"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "pbj320-research-workflows",
+  "displayName": "PBJ320 Research Workflows",
+  "version": "1.0.0",
+  "description": "Public nursing home staffing research workflows for journalists, ombudsmen, advocates and researchers.",
+  "author": {
+    "name": "320 Consulting LLC",
+    "email": "eric@320insight.com",
+    "url": "https://320insight.com/"
+  },
+  "homepage": "https://www.pbj320.com/agents",
+  "documentationUrl": "https://www.pbj320.com/agents",
+  "supportUrl": "https://www.pbj320.com/contact",
+  "privacyPolicyUrl": "https://www.pbj320.com/privacy",
+  "keywords": [
+    "nursing homes",
+    "CMS",
+    "staffing",
+    "public data",
+    "research"
+  ]
+}
