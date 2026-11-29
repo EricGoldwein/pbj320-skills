@@ -2,6 +2,24 @@
 
 Public nursing home staffing research from 320 Consulting LLC. Six text-based skills help journalists, ombudsmen, advocates, researchers and attorneys interpret available public CMS Payroll-Based Journal data. The plugin connects only to the existing read-only PBJ320 public MCP endpoint, with no account or credentials required.
 
+## Install in Claude Code
+
+You need Git read access to the private GitHub repository. Run this in Claude Code:
+
+```text
+/plugin install pbj320-research-workflows --marketplace EricGoldwein/pbj320-skills
+```
+
+To add the marketplace and install in separate steps, run these commands in your terminal:
+
+```sh
+claude plugin marketplace add EricGoldwein/pbj320-skills
+claude plugin install pbj320-research-workflows@pbj320-skills
+```
+
+The public PBJ320 MCP connection requires no account or credentials.
+
+
 ## Workflows
 
 - Staffing trend analysis

@@ -1,0 +1,14 @@
+{
+  "name": "pbj320-skills",
+  "description": "Public nursing home staffing research workflows from 320 Consulting.",
+  "owner": {
+    "name": "320 Consulting LLC"
+  },
+  "plugins": [
+    {
+      "name": "pbj320-research-workflows",
+      "source": "./",
+      "description": "Public nursing home staffing research workflows using the anonymous PBJ320 connector."
+    }
+  ]
+}
