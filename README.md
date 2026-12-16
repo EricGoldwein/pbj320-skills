@@ -4,7 +4,7 @@ Public nursing home staffing research from 320 Consulting LLC. Six text-based sk
 
 ## Install in Claude Code
 
-You need Git read access to the private GitHub repository. Run this in Claude Code:
+The GitHub skills repository is public. Run this in Claude Code:
 
 ```text
 /plugin install pbj320-research-workflows --marketplace EricGoldwein/pbj320-skills
