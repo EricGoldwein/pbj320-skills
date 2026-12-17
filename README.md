@@ -1,4 +1,4 @@
-# PBJ320 Research
+# PBJ320 Research Workflows
 
 **Public nursing home staffing research in Claude.**
 
@@ -23,9 +23,9 @@ These are example research questions, not precomputed findings.
 
 ## How it works
 
-PBJ320 Research packages six text-based research skills. The skills use the read-only PBJ320 public MCP connector to retrieve eligible nursing home staffing data and guide interpretation. No account or authentication is required for that public connection.
+PBJ320 Research Workflows packages six text-based research skills. The skills use the read-only PBJ320 public MCP connector to retrieve eligible nursing home staffing data and guide interpretation. No account or authentication is required for that public connection.
 
-- **PBJ320 Research:** the research skills and instructions in this repository.
+- **PBJ320 Research Workflows:** the research skills and instructions in this repository.
 - **PBJ320 public data connector:** the data-access service used by the skills.
 - **PBJ320:** the broader nursing home research website and services.
 
