@@ -1,6 +1,6 @@
 {
   "name": "pbj320-skills",
-  "description": "Public nursing home staffing research from 320 Consulting.",
+  "description": "Public nursing home staffing research workflows from 320 Consulting.",
   "owner": {
     "name": "320 Consulting LLC"
   },
@@ -8,7 +8,7 @@
     {
       "name": "pbj320-research-workflows",
       "source": "./",
-      "description": "Research U.S. nursing home staffing with public CMS data. Compare facilities, investigate staffing trends, and prepare source-backed research briefs."
+      "description": "Public nursing home staffing research workflows using the anonymous PBJ320 connector."
     }
   ]
 }
