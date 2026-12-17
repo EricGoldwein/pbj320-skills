@@ -1,3 +1,5 @@
+<img src=".claude-plugin/icon.png" alt="PBJ320" width="88" />
+
 # PBJ320 Research
 
 **Public nursing home staffing research in Claude.**
