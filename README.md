@@ -1,24 +1,6 @@
 # PBJ320 Research Workflows
 
-Public nursing home staffing research from 320 Consulting LLC. Six text-based skills help journalists, ombudsmen, advocates, researchers and attorneys interpret available public CMS Payroll-Based Journal data. The plugin connects only to the existing read-only PBJ320 public MCP endpoint, with no account or credentials required.
-
-## Install in Claude Code
-
-The GitHub skills repository is public. Run this in Claude Code:
-
-```text
-/plugin install pbj320-research-workflows --marketplace EricGoldwein/pbj320-skills
-```
-
-To add the marketplace and install in separate steps, run these commands in your terminal:
-
-```sh
-claude plugin marketplace add EricGoldwein/pbj320-skills
-claude plugin install pbj320-research-workflows@pbj320-skills
-```
-
-The public PBJ320 MCP connection requires no account or credentials.
-
+Public nursing home staffing research from 320 Consulting LLC. Six text-based skills help journalists, ombudsmen, advocates, researchers and attorneys interpret available public CMS Payroll-Based Journal data. The plugin connects only to the existing read-only PBJ320 public MCP endpoint, with no account or authentication required.
 
 ## Workflows
 
@@ -31,7 +13,7 @@ The public PBJ320 MCP connection requires no account or credentials.
 
 ## Scope and data handling
 
-The skills send bounded facility identifiers, geography, quarter, metric and methodology queries to `https://www.pbj320.com/mcp/public`. The plugin contains no executable code, local scripts, hooks, data archives, credentials or private-service configuration. It does not collect or store additional information itself. The remote service is governed by the [PBJ320 privacy policy](https://www.pbj320.com/privacy). Do not send private client or resident information to the connector. Public tools cover eligible quarterly staffing, certified geographic benchmarks and source availability; availability and validation can change. They do not provide daily staffing investigations, employee-level analysis, inspections, enforcement, ownership portfolios or private litigation workspaces. Preliminary screening does not establish liability, regulatory compliance or care quality.
+The skills send bounded facility identifiers, geography, quarter, metric and methodology queries to `https://www.pbj320.com/mcp/public`. The plugin contains no executable code, local scripts, hooks, data archives, authentication secrets or private-service configuration. It does not collect or store additional information itself. The remote service is governed by the [PBJ320 privacy policy](https://www.pbj320.com/privacy). Do not send private client or resident information to the connector. Public tools cover eligible quarterly staffing, certified geographic benchmarks and source availability; availability and validation can change. They do not provide daily staffing investigations, employee-level analysis, inspections, enforcement, ownership portfolios or private litigation workspaces. Preliminary screening does not establish liability, regulatory compliance or care quality.
 
 ## Examples
 
