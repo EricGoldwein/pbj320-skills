@@ -1,8 +1,8 @@
 {
   "name": "pbj320-research-workflows",
-  "displayName": "PBJ320 Research Workflows",
-  "version": "1.0.1",
-  "description": "Public nursing home staffing research workflows for journalists, ombudsmen, advocates and researchers.",
+  "displayName": "PBJ320 Research",
+  "version": "1.0.2",
+  "description": "Research U.S. nursing home staffing with public CMS data. Compare facilities, investigate staffing trends, and prepare source-backed research briefs.",
   "author": {
     "name": "320 Consulting LLC",
     "email": "eric@320insight.com",
